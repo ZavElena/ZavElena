@@ -10,7 +10,6 @@
 
 <a href="mailto:len5551@yandex.ru"><img src="https://img.shields.io/badge/len5551@yandex.ru-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://novosibirsk.hh.ru/resume/01bcaa28ff0d9df2b00039ed1f557967375764"><img src="https://img.shields.io/badge/hh.ru-резюме-E32C2C?style=for-the-badge" alt="hh.ru"></a>
-<a href="https://elenazavyalova.ru"><img src="https://img.shields.io/badge/elenazavyalova.ru-222222?style=for-the-badge" alt="Сайт"></a>
 <a href="https://sql-academy.org/ru/profile/6afc09a99173870046026ce0"><img src="https://img.shields.io/badge/SQL_Academy-4B8BBE?style=for-the-badge" alt="SQL Academy"></a>
 
 </div>
