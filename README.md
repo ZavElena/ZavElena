@@ -19,9 +19,9 @@
 <table>
 <tr>
 <td align="center" width="25%">
-<h3>4 ujlf</h3>
+<h3>4 года</h3>
 <sub>автоматизации финансовой отчетности</sub>
-</td>
+
 <tr>
 <td align="center" width="25%">
 <h3>7 лет</h3>
