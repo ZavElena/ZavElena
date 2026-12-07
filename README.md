@@ -14,35 +14,30 @@
 
 </div>
 
----
-
 <table>
 <tr>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>4 года</h3>
-<sub>автоматизации финансовой отчетности</sub>
-
-<tr>
-<td align="center" width="25%">
+<sub>финансовой отчётности</sub>
+</td>
+<td align="center" width="20%">
 <h3>7 лет</h3>
 <sub>в аналитике</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>3 BI</h3>
 <sub>DataLens · Tableau · BiGO</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>150+</h3>
 <sub>продуктов и площадок</sub>
 </td>
-<td align="center" width="25%">
+<td align="center" width="20%">
 <h3>10</h3>
 <sub>операционных систем</sub>
 </td>
 </tr>
 </table>
-
----
 
 ## О себе
 
