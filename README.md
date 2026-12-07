@@ -27,8 +27,10 @@
 ---
 
 
-**Смотреть работы:** [аналитический дашборд показателей Яндекс Афиши](https://datalens.ru/s4kz9eqehkbud-analiticheskiy-dashbord-pokazateley-yandeks-afisha) ·
-[дашборд рынка недвижимости](https://datalens.ru/nyfboksc0oci9-dashbord-dlya-agentstva-nedvizhimosti) в Yandex DataLens ·
+**Смотреть работы:**
+[аналитический дашборд показателей Яндекс Афиши](https://datalens.ru/s4kz9eqehkbud-analiticheskiy-dashbord-pokazateley-yandeks-afisha) ·
+[дашборд рынка недвижимости](https://datalens.ru/nyfboksc0oci9-dashbord-dlya-agentstva-nedvizhimosti) в Yandex DataLens 
+
 [дашборд по отменам и возвратам в интернет-магазине](https://public.tableau.com/app/profile/elena.zavyalova/viz/_17951641960370/Dashboard1) в Tableau Public.
 
 ---
