@@ -18,7 +18,7 @@
 <tr>
 <td align="center" width="20%">
 <h3>4 года</h3>
-<sub>финансовой отчётности</sub>
+<sub>автоматизации финансовой отчётности</sub>
 </td>
 <td align="center" width="20%">
 <h3>7 лет</h3>
